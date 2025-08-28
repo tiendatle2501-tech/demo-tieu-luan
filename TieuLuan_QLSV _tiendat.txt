@@ -107,7 +107,7 @@ void xoasv()
     printf("Khong tim thay de xoa!\n");//n?u ko g?p return cÛ ngh?a l‡ ko t?m th?y sv
 }                                                                                    
  void capnhatsv(sinhvien ds[], int danhap,char ma[], char newHoten[], char newLop[], float newDiem) {
-for (int i = 0; i < danhap; i++) {
+ for (int i = 0; i < danhap; i++) {
 if (strcmp(ds[i].masv, ma) == 0) { // So sánh mã SV
 if (strlen(newHoten) > 0) strcpy(ds[i].hoten, newHoten); // Nếu có nhập tên mới thì cập nhật
 if (strlen(newLop) > 0) strcpy(ds[i].lop, newLop); // Nếu có nhập lớp mới thì cập nhật
